@@ -1,43 +1,43 @@
 # Solana Ecosystem Report
-*Auto-generated 2026-11-28T15:15:44.425148+00:00*
+*Auto-generated 2026-11-29T15:17:41.196209+00:00*
 
 ## Market
-- **SOL price:** $70.62 (-1.1% 24h)
-- **Market cap:** $41.84B
-- **24h volume:** $1.77B
+- **SOL price:** $71.92 (1.88% 24h)
+- **Market cap:** $42.60B
+- **24h volume:** $1.69B
 
 ## DeFi
-- **Solana TVL:** $4.55B (-1.62% 24h)
-- **DEX volume (24h):** $1.03B
+- **Solana TVL:** $4.55B (-1.29% 24h)
+- **DEX volume (24h):** $806.62M
 
 ## Network
 - **Health:** ok
-- **Avg TPS (recent samples):** 1728.7
-- **Avg slot time:** 0.213s
-- **Epoch:** 1099 (53.75% complete)
-- **Absolute slot:** 475,000,220
+- **Avg TPS (recent samples):** 1732.6
+- **Avg slot time:** 0.214s
+- **Epoch:** 1100 (47.61% complete)
+- **Absolute slot:** 475,405,669
 
 ## Validators
-- **Active:** 654  |  **Delinquent:** 11 (1.65%)
-- **Avg commission:** 13.3%
+- **Active:** 652  |  **Delinquent:** 18 (2.69%)
+- **Avg commission:** 13.04%
 
 ### Top validators by stake
 | # | Node | Stake (SOL) | Commission |
 |---|------|------------|------------|
-| 1 | HEL1USMZKAL2... | 16,820,639 | 0% |
-| 2 | Fd7btgySsrju... | 15,937,964 | 7% |
-| 3 | DRpbCBMxVnDK... | 12,430,259 | 0% |
-| 4 | E1r4Psq84tHf... | 10,239,621 | 0% |
-| 5 | 7jtWrBuj9k2E... | 9,920,125 | 10% |
-| 6 | JUPiTERkf97e... | 9,625,966 | 5% |
-| 7 | C8Bey3LKVJHV... | 9,299,548 | 7% |
-| 8 | EvnRmnMrd69k... | 8,045,358 | 7% |
-| 9 | Awes4Tr6TX8J... | 6,973,110 | 0% |
-| 10 | 9eGrDohdNTAo... | 6,346,579 | 5% |
+| 1 | HEL1USMZKAL2... | 16,823,496 | 0% |
+| 2 | Fd7btgySsrju... | 15,950,856 | 7% |
+| 3 | DRpbCBMxVnDK... | 12,438,404 | 0% |
+| 4 | E1r4Psq84tHf... | 10,241,092 | 0% |
+| 5 | 7jtWrBuj9k2E... | 9,932,550 | 10% |
+| 6 | JUPiTERkf97e... | 9,634,649 | 5% |
+| 7 | C8Bey3LKVJHV... | 9,309,263 | 7% |
+| 8 | EvnRmnMrd69k... | 8,050,098 | 7% |
+| 9 | Awes4Tr6TX8J... | 6,973,945 | 0% |
+| 10 | 9eGrDohdNTAo... | 6,347,251 | 5% |
 
 ## Anomaly alerts
-- **[MEDIUM]** Validator delinquency 1.65% (>1%)
+- **[MEDIUM]** Validator delinquency 2.69% (>1%)
 
 ## Supply
-- **Total SOL:** 638,346,364
-- **Circulating SOL:** 592,430,438
+- **Total SOL:** 638,407,220
+- **Circulating SOL:** 592,485,468
