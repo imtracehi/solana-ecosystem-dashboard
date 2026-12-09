@@ -1,43 +1,44 @@
 # Solana Ecosystem Report
-*Auto-generated 2026-12-08T17:54:02.506288+00:00*
+*Auto-generated 2026-12-09T20:16:09.126998+00:00*
 
 ## Market
-- **SOL price:** $59.93 (-0.47% 24h)
-- **Market cap:** $35.57B
-- **24h volume:** $2.87B
+- **SOL price:** $61.60 (2.35% 24h)
+- **Market cap:** $36.58B
+- **24h volume:** $3.47B
 
 ## DeFi
-- **Solana TVL:** $4.11B (-1.61% 24h)
-- **DEX volume (24h):** $1.44B
+- **Solana TVL:** $4.33B (5.47% 24h)
+- **DEX volume (24h):** $1.04B
 
 ## Network
 - **Health:** ok
-- **Avg TPS (recent samples):** 2210.6
-- **Avg slot time:** 0.213s
-- **Epoch:** 1108 (98.91% complete)
-- **Absolute slot:** 479,083,298
+- **Avg TPS (recent samples):** 2019.4
+- **Avg slot time:** 0.214s
+- **Epoch:** 1110 (1.77% complete)
+- **Absolute slot:** 479,527,636
 
 ## Validators
-- **Active:** 636  |  **Delinquent:** 38 (5.64%)
-- **Avg commission:** 13.55%
+- **Active:** 635  |  **Delinquent:** 40 (5.93%)
+- **Avg commission:** 13.43%
 
 ### Top validators by stake
 | # | Node | Stake (SOL) | Commission |
 |---|------|------------|------------|
-| 1 | HEL1USMZKAL2... | 16,274,243 | 0% |
-| 2 | Fd7btgySsrju... | 16,182,802 | 7% |
-| 3 | DRpbCBMxVnDK... | 11,051,685 | 0% |
-| 4 | E1r4Psq84tHf... | 10,154,923 | 0% |
-| 5 | 7jtWrBuj9k2E... | 10,081,223 | 10% |
-| 6 | C8Bey3LKVJHV... | 9,027,323 | 7% |
-| 7 | JUPiTERkf97e... | 8,860,043 | 5% |
-| 8 | EvnRmnMrd69k... | 7,932,068 | 7% |
-| 9 | Awes4Tr6TX8J... | 6,931,308 | 0% |
-| 10 | 5pPRHniefFjk... | 6,409,411 | 5% |
+| 1 | HEL1USMZKAL2... | 16,329,808 | 0% |
+| 2 | Fd7btgySsrju... | 16,203,185 | 7% |
+| 3 | DRpbCBMxVnDK... | 11,479,219 | 0% |
+| 4 | 7jtWrBuj9k2E... | 10,197,784 | 10% |
+| 5 | E1r4Psq84tHf... | 10,103,111 | 0% |
+| 6 | C8Bey3LKVJHV... | 8,931,992 | 7% |
+| 7 | JUPiTERkf97e... | 8,901,117 | 5% |
+| 8 | EvnRmnMrd69k... | 7,947,829 | 7% |
+| 9 | Awes4Tr6TX8J... | 7,006,837 | 0% |
+| 10 | 5pPRHniefFjk... | 6,438,151 | 5% |
 
 ## Anomaly alerts
-- **[MEDIUM]** Validator delinquency 5.64% (>1%)
+- **[MEDIUM]** Validator delinquency 5.93% (>1%)
+- **[MEDIUM]** TVL moved 5.47% in 24h
 
 ## Supply
-- **Total SOL:** 638,891,809
-- **Circulating SOL:** 593,811,199
+- **Total SOL:** 639,013,281
+- **Circulating SOL:** 593,921,258
