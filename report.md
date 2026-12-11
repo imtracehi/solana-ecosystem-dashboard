@@ -1,25 +1,25 @@
 # Solana Ecosystem Report
-*Auto-generated 2026-12-10T22:11:04.841660+00:00*
+*Auto-generated 2026-12-11T23:02:44.270382+00:00*
 
 ## Market
-- **SOL price:** $58.86 (-5.04% 24h)
-- **Market cap:** $34.96B
-- **24h volume:** $2.50B
+- **SOL price:** $57.17 (-1.3% 24h)
+- **Market cap:** $33.97B
+- **24h volume:** $3.21B
 
 ## DeFi
-- **Solana TVL:** $4.07B (-1.87% 24h)
-- **DEX volume (24h):** $1.32B
+- **Solana TVL:** $3.97B (-6.69% 24h)
+- **DEX volume (24h):** $1.11B
 
 ## Network
 - **Health:** ok
-- **Avg TPS (recent samples):** 2291.2
+- **Avg TPS (recent samples):** 2043.3
 - **Avg slot time:** 0.215s
-- **Epoch:** 1111 (2.45% complete)
-- **Absolute slot:** 479,962,573
+- **Epoch:** 1111 (98.96% complete)
+- **Absolute slot:** 480,379,524
 
 ## Validators
-- **Active:** 637  |  **Delinquent:** 41 (6.05%)
-- **Avg commission:** 13.39%
+- **Active:** 636  |  **Delinquent:** 42 (6.19%)
+- **Avg commission:** 13.56%
 
 ### Top validators by stake
 | # | Node | Stake (SOL) | Commission |
@@ -36,8 +36,9 @@
 | 10 | 5pPRHniefFjk... | 6,449,307 | 5% |
 
 ## Anomaly alerts
-- **[MEDIUM]** Validator delinquency 6.05% (>1%)
+- **[MEDIUM]** Validator delinquency 6.19% (>1%)
+- **[MEDIUM]** TVL moved -6.69% in 24h
 
 ## Supply
-- **Total SOL:** 639,073,781
-- **Circulating SOL:** 593,976,350
+- **Total SOL:** 639,073,338
+- **Circulating SOL:** 594,180,505
