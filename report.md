@@ -1,44 +1,43 @@
 # Solana Ecosystem Report
-*Auto-generated 2026-12-19T11:41:35.964514+00:00*
+*Auto-generated 2026-12-20T11:49:12.111685+00:00*
 
 ## Market
-- **SOL price:** $60.08 (8.7% 24h)
-- **Market cap:** $35.80B
-- **24h volume:** $3.52B
+- **SOL price:** $59.86 (-0.67% 24h)
+- **Market cap:** $35.67B
+- **24h volume:** $1.53B
 
 ## DeFi
-- **Solana TVL:** $4.07B (4.11% 24h)
-- **DEX volume (24h):** $1.01B
+- **Solana TVL:** $4.05B (0.43% 24h)
+- **DEX volume (24h):** $857.32M
 
 ## Network
 - **Health:** ok
-- **Avg TPS (recent samples):** 1183.4
-- **Avg slot time:** 0.217s
-- **Epoch:** 1118 (95.61% complete)
-- **Absolute slot:** 483,389,044
+- **Avg TPS (recent samples):** 940.8
+- **Avg slot time:** 0.216s
+- **Epoch:** 1119 (88.58% complete)
+- **Absolute slot:** 483,790,676
 
 ## Validators
-- **Active:** 640  |  **Delinquent:** 44 (6.43%)
-- **Avg commission:** 13.67%
+- **Active:** 637  |  **Delinquent:** 48 (7.01%)
+- **Avg commission:** 13.59%
 
 ### Top validators by stake
 | # | Node | Stake (SOL) | Commission |
 |---|------|------------|------------|
-| 1 | AgasPtDaFpC1... | 16,545,408 | 7% |
-| 2 | HEL1USMZKAL2... | 16,296,380 | 0% |
-| 3 | DRpbCBMxVnDK... | 11,045,708 | 0% |
-| 4 | 7jtWrBuj9k2E... | 10,323,790 | 10% |
-| 5 | E1r4Psq84tHf... | 9,984,767 | 0% |
-| 6 | E8fRwe9kbkZL... | 9,219,285 | 7% |
-| 7 | JUPiTERkf97e... | 8,921,892 | 5% |
-| 8 | EvnRmnMrd69k... | 8,082,196 | 7% |
-| 9 | Awes4Tr6TX8J... | 6,932,650 | 0% |
-| 10 | 5pPRHniefFjk... | 6,523,885 | 5% |
+| 1 | AgasPtDaFpC1... | 16,686,477 | 7% |
+| 2 | HEL1USMZKAL2... | 16,304,189 | 0% |
+| 3 | DRpbCBMxVnDK... | 11,059,335 | 0% |
+| 4 | 7jtWrBuj9k2E... | 10,399,083 | 10% |
+| 5 | E1r4Psq84tHf... | 9,986,324 | 0% |
+| 6 | E8fRwe9kbkZL... | 9,211,726 | 7% |
+| 7 | JUPiTERkf97e... | 8,952,954 | 5% |
+| 8 | EvnRmnMrd69k... | 8,085,031 | 7% |
+| 9 | Awes4Tr6TX8J... | 6,934,484 | 0% |
+| 10 | 5pPRHniefFjk... | 6,542,894 | 5% |
 
 ## Anomaly alerts
-- **[MEDIUM]** Validator delinquency 6.43% (>1%)
-- **[MEDIUM]** SOL price moved 8.7% in 24h
+- **[MEDIUM]** Validator delinquency 7.01% (>1%)
 
 ## Supply
-- **Total SOL:** 639,495,437
-- **Circulating SOL:** 595,703,212
+- **Total SOL:** 639,555,927
+- **Circulating SOL:** 595,858,160
